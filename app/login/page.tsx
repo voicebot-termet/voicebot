@@ -61,7 +61,7 @@ export default function LoginPage() {
           Centrum obsługi zgłoszeń
         </p>
 
-        <form onSubmit={handleSubmit} className="space-y-4">
+        <form method="post" onSubmit={handleSubmit} className="space-y-4">
           <div>
             <label htmlFor="password" className="block text-xs font-medium text-gray-600 mb-1">
               Hasło
